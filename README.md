@@ -12,8 +12,8 @@ No Arduino IDE required! You can flash the pre-compiled firmware directly from y
 
 | Option | Link | Description |
 |---|---|---|
-| 🌐 **1-Click Web Flasher** | [**Flash Firmware Online**](https://quadever-launcher.onrender.com/flasher?app=1785854326275) | Flash directly via USB using Chrome/Edge (Web Serial) |
-| 📦 **Firmware Binary (.bin)** | [**Download Binary File**](https://quadever-launcher.onrender.com/apps/download/1785854326275) | Direct download for esptool.py or OTA Launchers |
+| 🌐 **1-Click Web Flasher** | [**Flash Firmware Online**](https://quadever-launcher.vercel.app/flasher?app=1785854326275) | Flash directly via USB using Chrome/Edge (Web Serial) |
+| 📦 **Firmware Binary (.bin)** | [**Download Binary File**](https://quadever-launcher.vercel.app/apps/download/1785854326275) | Direct download for esptool.py or OTA Launchers |
 
 ---
 
